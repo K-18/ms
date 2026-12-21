@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "nightwatch-policy-v1",
+  "repoName": "ms",
+  "protectedPaths": [
+    "package.json",
+    "package-lock.json",
+    "yarn.lock",
+    "pnpm-lock.yaml",
+    ".github/workflows/**"
+  ],
+  "maxDiffLines": 120,
+  "maxTouchedFiles": 4,
+  "requirePassingTests": true,
+  "requireZeroSecrets": true,
+  "permissionMode": "fail-on-ask"
+}
